@@ -21,7 +21,9 @@ function displayMeals(items) {
         <h3>${product.name}</h3>
         <p>${product.description}</p>
         <p class="product-price">E${product.price.toFixed(2)}</p>
-        <button class="button" type="button">Add to Cart</button>
+        <button class="button add-to-cart" data-product-id="${product.id}" type="button">
+            Add to Cart
+        </button>
       </div>
     `;
 
@@ -62,4 +64,38 @@ categories.forEach((category) => {
     option.value = category;
     option.textContent = category;
     categoryFilter.appendChild(option);
+});
+
+
+
+// Add products to the shopping cart
+mealContainer.addEventListener("click", (event) => {
+    const button = event.target.closest(".add-to-cart");
+
+    if (!button) return;
+
+    const productId = Number(button.dataset.productId);
+
+    const selectedProduct = products.find(
+        (product) => product.id === productId
+    );
+
+    let cart = JSON.parse(localStorage.getItem("quickbite-cart")) || [];
+
+    const existingItem = cart.find(
+        (item) => item.id === productId
+    );
+
+    if (existingItem) {
+        existingItem.quantity++;
+    } else {
+        cart.push({
+            ...selectedProduct,
+            quantity: 1
+        });
+    }
+
+    localStorage.setItem("quickbite-cart", JSON.stringify(cart));
+
+    alert(`${selectedProduct.name} added to your cart!`);
 });

@@ -6,27 +6,60 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="QuickBite - Your favourite meals, just a few clicks away.">
     <title>QuickBite | Home</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@600;700;800;900&family=Caveat:wght@600;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <script src="js/main.js" defer></script>
+
 </head>
 
-<body>
-    <header>
-        <h1>QuickBite</h1>
-        <p>Your Favourite Meals, Just a Few Clicks Away.</p>
+<body class="home-page">
+
+    <header class="home-header">
+        <div class="brand">
+            <img src="images/burger-moon-logo.jpg" alt="QuickBite burger logo">
+            <h1>Quick<span>Bite</span></h1>
+        </div>
+
+        <nav class="main-nav">
+            <a href="index.html" class="active">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="inspiration.html">Meal Inspiration</a>
+            <a href="cart.html">Cart</a>
+            <a href="checkout.html">Checkout</a>
+        </nav>
     </header>
 
     <main>
-        <section class="hero">
-            <h2>Good Food, Just a Few Clicks Away!</h2>
-            <p>Discover delicious meals and order your favourites with ease.</p>
-            <a href="menu.html" class="button">Explore Our Menu</a>
+        <section class="home-hero">
+
+
+            <div class="hero-content">
+                <h2><span class="splash-q">Q</span>uick<span class="bite-word">Bite</span></h2>
+
+
+                <h3>Good Food. Great Mood.</h3>
+
+                <p>Delicious meals, fast and easy!</p>
+
+                <a href="menu.html" class="hero-button">
+                    Explore Our Menu <span>→</span>
+                </a>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/quickbite-hero.png" alt="Delicious QuickBite burger">
+            </div>
+
+
         </section>
     </main>
 
-    <footer>
+    <footer class="home-footer">
         <p>&copy; 2026 QuickBite. All rights reserved.</p>
     </footer>
+
 </body>
 
 </html>

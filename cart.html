@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="View and manage your QuickBite shopping cart.">
+    <title>QuickBite | Shopping Cart</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/cart.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>QuickBite</h1>
+        <p>Your Favourite Meals, Just a Few Clicks Away.</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="inspiration.html">Meal Inspiration</a>
+            <a href="cart.html">Cart 🛒</a>
+        </nav>
+    </header>
+
+    <main class="cart-section">
+        <h2>Your Shopping Cart</h2>
+        <p>Review your delicious selections before checkout.</p>
+
+        <div id="cart-container">
+            <p>Your cart is currently empty.</p>
+        </div>
+        <div class="cart-summary">
+            <h3>Total: E<span id="cart-total">0.00</span></h3>
+        
+            <button id="clear-cart" class="button" type="button">
+                Clear Cart
+            </button>
+        
+            <a href="checkout.html" class="button">Proceed to Checkout</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 QuickBite. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

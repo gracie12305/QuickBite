@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover delicious meal inspiration with QuickBite.">
+    <title>QuickBite | Meal Inspiration</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/inspiration.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>QuickBite</h1>
+        <p>Your Favourite Meals, Just a Few Clicks Away.</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="inspiration.html">Meal Inspiration</a>
+            <a href="cart.html">Cart 🛒</a>
+        </nav>
+    </header>
+
+    <main class="menu-section">
+        <h2>Discover Meal Inspiration</h2>
+        <p>Explore delicious meal ideas from around the world!</p>
+
+        <div class="menu-controls">
+            <input type="search" id="inspiration-search" placeholder="Search for a meal..."
+                aria-label="Search meal inspiration">
+            <button class="button" id="search-meals" type="button">
+                Search
+            </button>
+        </div>
+
+        <div id="inspiration-container" class="meal-grid">
+            <p>Loading delicious inspiration...</p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 QuickBite. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

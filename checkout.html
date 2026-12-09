@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete your QuickBite food order.">
+    <title>QuickBite | Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/checkout.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>QuickBite</h1>
+        <p>Your Favourite Meals, Just a Few Clicks Away.</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="inspiration.html">Meal Inspiration</a>
+            <a href="cart.html">Cart 🛒</a>
+        </nav>
+    </header>
+
+    <main class="checkout-section">
+        <h2>Complete Your Order</h2>
+        <p>Just a few more details and your food will be on its way!</p>
+
+        <form id="checkout-form">
+            <h3>Customer Information</h3>
+
+            <label for="customer-name">Full Name</label>
+            <input type="text" id="customer-name" required>
+
+            <label for="customer-email">Email Address</label>
+            <input type="email" id="customer-email" required>
+
+            <label for="customer-phone">Phone Number</label>
+            <input type="tel" id="customer-phone" required>
+
+            <h3>Order Method</h3>
+
+            <label for="order-method">Choose your preferred option</label>
+            <select id="order-method" required>
+                <option value="">Select an option</option>
+                <option value="Collection">Collection</option>
+                <option value="Delivery">Delivery</option>
+            </select>
+
+            <div id="address-container" hidden>
+                <label for="delivery-address">Delivery Address</label>
+                <textarea id="delivery-address" rows="3" placeholder="Enter your delivery address"></textarea>
+            </div>
+
+            <div id="checkout-message" role="alert" aria-live="polite"></div>
+
+            <h3>Order Summary</h3>
+            <div id="checkout-summary"></div>
+
+            <h3>Total: E<span id="checkout-total">0.00</span></h3>
+
+            <button type="submit" class="button">
+                Confirm Order
+            </button>
+        </form>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 QuickBite. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>
